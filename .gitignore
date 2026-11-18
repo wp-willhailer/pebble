@@ -1,0 +1,3 @@
+# local secrets (security checklist 2026-11-17)
+.env*
+!.env.example
