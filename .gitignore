@@ -1,3 +1,8 @@
 # local secrets (security checklist 2026-11-17)
 .env*
 !.env.example
+
+# Claude Code local files: can hold full commands, including keys. Never commit.
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
